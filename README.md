@@ -137,3 +137,13 @@ Mini is free and made by one person. If it saves you time, a star helps other ar
 ## License
 
 MIT. Made by Atharva Patil | P4inz | P4inz Interactive Labs. The PureRef reader comes from Kanvaz, see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## More from P4INZ
+
+- [Kanvaz](https://atharvapatil.tech/kanvaz/): Your references, connected.
+- [BeamDrop](https://atharvapatil.tech/beamdrop/): Send files to your phone over your own Wi-Fi.
+- [MINK](https://atharvapatil.tech/projects/mink/): A programming language that compiles to one native Windows .exe.
+- [Project Ascent](https://atharvapatil.tech/ascent/): A climber, a rotten tower, and levels that re-roll every time you die.
+- [Painz Browser](https://atharvapatil.tech/painz-browser/): A browser that keeps quiet.
+
+All projects are on [atharvapatil.tech/work](https://atharvapatil.tech/work/), the portfolio is [atharvapatil.tech](https://atharvapatil.tech/), the code is at [github.com/p4inz-code](https://github.com/p4inz-code) and email is [atharva.patil.cg@gmail.com](mailto:atharva.patil.cg@gmail.com).
