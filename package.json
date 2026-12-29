@@ -16,6 +16,9 @@
     "electron": "44.10.0",
     "electron-builder": "^26.0.0"
   },
+  "overrides": {
+    "tar": "8.2.1"
+  },
   "build": {
     "appId": "com.p4inz.kanvazmini",
     "productName": "Kanvaz Mini",
